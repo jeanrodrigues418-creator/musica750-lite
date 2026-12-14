@@ -1,0 +1,13 @@
+*.keystore
+*.jks
+*.apk
+*.idsig
+build/
+releases/
+tooling/
+original/
+.env
+*.env
+*secret*
+*token*
+*password*
