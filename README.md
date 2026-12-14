@@ -1,5 +1,14 @@
 # Música750 Lite — APK offline
 
+## 📱 Só para celular Android — não é programa de PC
+
+**[⬇️ Baixar o APK v1.8](Musica750-Lite-v1.8.apk)** — baixe no celular
+Android e instale lá. No computador o APK não instala.
+
+Player de música do JEAN GAME 750, feito para celular fraco: leve,
+100% offline, sem login e sem permissão de internet. Ele toca as
+músicas que já estão no seu aparelho, sem copiar os arquivos.
+
 Versão Android nativa (Java, sem bibliotecas externas) feita a partir do zip do Grok.
 O app original era web (React/TanStack, com servidor/login); esta versão remove
 servidor e login e funciona 100% offline, sem permissão de internet.
@@ -116,7 +125,8 @@ Permissões: FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK,
 POST_NOTIFICATIONS, WAKE_LOCK e músicas/arquivos (só ao tocar em
 "Pegar músicas do celular"). Sem INTERNET.
 
-## Repositório privado
-Cópia de código do Música750 Lite v1.8 preparada para o GitHub privado do Jean.
-Chave de assinatura, senhas, APK, ícones binários, build, tooling e o projeto
+## Repositório público
+Código e APK do Música750 Lite v1.8 no GitHub público do Jean
+(JEAN GAME 750), para qualquer pessoa ver e baixar no celular Android.
+Chave de assinatura, senhas, ícones binários, build, tooling e o projeto
 web original ficam fora desta cópia.
